@@ -1,12 +1,11 @@
 """
-Describe your program
-First Last - Date
+This program greets the user after asking their name
+J. Cihlar - September 2025
 """
 
-# This is a single line comment
 
 def main() -> None:
-    pass
+    print("Hello, world!") # greet the user
 
 
 if __name__ == "__main__":
